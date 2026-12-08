@@ -1,5 +1,11 @@
 [
   {
+    "name": "aliexpress-s3",
+    "target": "esp32s3",
+    "sdkconfig": "config/sdkconfig.defaults;config/sdkconfig.defaults.esp32s3;config/sdkconfig.user.aliexpress",
+    "core": true
+  },
+  {
     "name": "esp32s3",
     "target": "esp32s3",
     "sdkconfig": "config/sdkconfig.defaults;config/sdkconfig.defaults.esp32s3",
