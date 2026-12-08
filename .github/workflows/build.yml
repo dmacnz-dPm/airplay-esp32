@@ -88,3 +88,13 @@ jobs:
         with:
           name: firmware-${{ matrix.name }}
           path: airplay2-receiver-${{ matrix.name }}.bin
+
+      - name: Upload OTA app binary
+        uses: actions/upload-artifact@v6
+        with:
+          name: ota-app-${{ matrix.name }}
+          path: |
+            build/*.bin
+            !build/merged-firmware.bin
+          if-no-files-found: ignore
+
